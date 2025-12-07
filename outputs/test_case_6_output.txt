@@ -1,0 +1,52 @@
+Test Case: TEST-006
+Description: Ambiguous Request
+Input Message: We need to speed things up
+
+===========================================================================
+NION ORCHESTRATION MAP
+===========================================================================
+
+USER REQUEST:
+We need to speed things up
+
+===========================================================================
+L1 PLAN
+===========================================================================
+[TASK-001] → L3:knowledge_retrieval (Cross-Cutting)
+    Purpose: Attempt to retrieve any relevant context
+
+[TASK-002] → L2:COMMUNICATION_COLLABORATION
+    Purpose: Request clarification from user
+    Depends On: TASK-001
+
+[TASK-003] → L3:evaluation (Cross-Cutting)
+    Purpose: Validate clarification request
+    Depends On: TASK-002
+
+===========================================================================
+L2/L3 EXECUTION
+===========================================================================
+
+[TASK-001] L3:knowledge_retrieval (Cross-Cutting)
+    Status: COMPLETED
+    Output:
+    • Current Milestone: Sprint 14
+    • Progress: ~68% complete
+    • Next Major Deliverable: Internal QA package by 2025-03-12
+    • Recent Updates: Backend integration 80% complete; UI polish pending
+    • Known Blockers: Vendor data delay; performance tuning required
+
+[TASK-002] L2:COMMUNICATION_COLLABORATION
+└─▶ [TASK-002-A] L3:qna
+    Status: COMPLETED
+    Output:
+    • No specific project data found. Please provide more context.
+
+[TASK-003] L3:evaluation (Cross-Cutting)
+    Status: COMPLETED
+    Output:
+    • Clarity: PASS
+    • Completeness: PASS
+    • Tone: PASS
+
+===========================================================================

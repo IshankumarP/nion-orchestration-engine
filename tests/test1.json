@@ -1,0 +1,80 @@
+{
+  "test_case_id": "TEST_001",
+  "description": "Status request covering all relevant L2 domains and cross-cutting",
+  "input": {
+    "user_request": "Can you give me a quick status update on the platform integration work? Also check if any risks are emerging."
+  },
+  "expected": {
+    "l1_intent": "STATUS_REQUEST",
+
+    "l1_plan_structure": [
+      {
+        "domain": "CROSS_CUTTING",
+        "agent": "knowledge_retrieval",
+        "inputs_type": "list"
+      },
+      {
+        "domain": "TRACKING_EXECUTION",
+        "agent": "action_item_extraction",
+        "inputs_type": "list"
+      },
+      {
+        "domain": "TRACKING_EXECUTION",
+        "agent": "risk_extraction",
+        "inputs_type": "list"
+      },
+      {
+        "domain": "COMMUNICATION_COLLABORATION",
+        "agent": "qna",
+        "inputs_type": "list"
+      },
+      {
+        "domain": "CROSS_CUTTING",
+        "agent": "evaluation",
+        "inputs_type": "list_or_empty"
+      },
+      {
+        "domain": "COMMUNICATION_COLLABORATION",
+        "agent": "message_delivery",
+        "inputs_type": "list_or_empty"
+      }
+    ],
+
+    "l2_expected_domains": [
+      "CROSS_CUTTING",
+      "TRACKING_EXECUTION",
+      "TRACKING_EXECUTION",
+      "COMMUNICATION_COLLABORATION",
+      "CROSS_CUTTING",
+      "COMMUNICATION_COLLABORATION"
+    ],
+
+    "l2_expected_agents": [
+      "knowledge_retrieval",
+      "action_item_extraction",
+      "risk_extraction",
+      "qna",
+      "evaluation",
+      "message_delivery"
+    ],
+
+    "output_format_expectations": {
+      "orchestration_map": {
+        "sections": [
+          "USER REQUEST",
+          "L1 PLAN",
+          "L2 EXECUTION SUMMARY"
+        ],
+        "l2_block_pattern": {
+          "starts_with": "────────────────────────────────────────────────────────",
+          "contains_keywords": [
+            "L2 DOMAIN:",
+            "Agent:",
+            "Inputs:",
+            "Output:"
+          ]
+        }
+      }
+    }
+  }
+}
