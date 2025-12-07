@@ -234,9 +234,9 @@ Verify outputs match expected format with proper:
 
 ## 👤 Author
 
-**[Your Name]**  
+**[Ishan]**  
 Internship Assessment - December 2024  
-Contact: [your.email@example.com]
+Contact: [ishankumar657@gmail.com]
 
 ## 📄 License
 
@@ -244,8 +244,9 @@ MIT License - see LICENSE file for details
 
 ## 🙏 Acknowledgments
 
-This implementation was created as part of the Nion Orchestration Internship Assessment. The three-tier architecture design demonstrates understanding of hierarchical agent systems and visibility boundaries.
+This implementation was created as part of the Nion Orchestration Internship Assessment.
 
 ---
 
-**Note**: This is a simplified educational implementation. Production systems would require additional considerations for scalability, error handling, security, and integration with real communication platforms.
+
+
